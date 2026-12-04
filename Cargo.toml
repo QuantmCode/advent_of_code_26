@@ -1,0 +1,8 @@
+[package]
+name = "dec1"
+version = "0.1.0"
+edition = "2024"
+default-run = "dec1"
+
+
+[dependencies]
