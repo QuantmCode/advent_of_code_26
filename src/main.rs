@@ -11,10 +11,15 @@ fn main() {
 
     match day_to_run.as_str() {
         "1" => {
+            println!("Enter which function you want to run: ");
             read_line(&mut func_to_run);
-            day1::run_day(func_to_run)
+            day1::run_day(func_to_run);
         }
-        "2" => day2::run_day(),
+        "2" => {
+            println!("Enter which function you want to run: ");
+            read_line(&mut func_to_run);
+            day2::run_day(func_to_run);
+        }
         _ => println!("Not implemented yet"),
     };
     day_to_run.clear();
