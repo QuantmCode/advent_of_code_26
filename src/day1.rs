@@ -1,4 +1,4 @@
-use std::{collections::HashMap, fs};
+use std::collections::HashMap;
 
 // Werte
 const IDS: &'static str = include_str!("../inputs/day1.txt");

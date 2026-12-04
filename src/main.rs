@@ -1,6 +1,7 @@
 use std::io as input;
 
 mod day1;
+mod day2;
 fn main() {
     println!("Enter which day you want to run: ");
     let mut day_to_run = String::from("");
@@ -9,10 +10,11 @@ fn main() {
     let mut func_to_run = String::from("");
 
     match day_to_run.as_str() {
-        "day1" => {
+        "1" => {
             read_line(&mut func_to_run);
             day1::run_day(func_to_run)
         }
+        "2" => day2::run_day(),
         _ => println!("Not implemented yet"),
     };
     day_to_run.clear();
